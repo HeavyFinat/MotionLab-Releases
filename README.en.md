@@ -18,25 +18,17 @@
 
 ---
 
-> **Current public release: MotionLab 2.9.6.**<br>
-> MotionLab 3.0.0 is being prepared for public release, with updated Glass, FX Library and Shake.
+> **Coming soon — MotionLab 3.0.0, a major update**<br>
+> Updated Glass, FX Library and Shake. Version 2.9.6 is currently available to download.
 
 ## A toolkit for your workflow
 
 Choose an After Effects preset, adjust its parameters in MotionLab, and apply it to your composition.
 
 <p align="center">
-  <img src="https://github.com/HeavyFinat/MotionLab-Releases/releases/download/v2.10.13/home-grid-980.png" alt="MotionLab home screen with tool cards" width="840">
+  <img src="assets/motionlab-3.0.0-home-en.webp" alt="MotionLab 3.0.0 home screen" width="840">
 </p>
-<p align="center"><sub>Interface of the current public release, 2.9.6.</sub></p>
-
-<details>
-<summary>See the alternative library layout</summary>
-
-<p align="center">
-  <img src="https://github.com/HeavyFinat/MotionLab-Releases/releases/download/v2.10.13/home-row-980.png" alt="MotionLab home screen in list layout" width="840">
-</p>
-</details>
+<p align="center"><sub>MotionLab 3.0.0 home screen</sub></p>
 
 ## What's inside
 
@@ -49,7 +41,11 @@ Choose an After Effects preset, adjust its parameters in MotionLab, and apply it
 | **Objects & My Presets** | Save and reuse your own objects and presets. |
 | **Media tools** | SRT subtitles, BPM detection, silence detection and media conversion. |
 
-## Coming soon: MotionLab 3.0.0
+## What's new in MotionLab 3.0.0
+
+<p align="center">
+  <img src="assets/motionlab-3.0.0-glass.webp" alt="Liquid Glass controls and seven presets in MotionLab 3.0.0" width="840">
+</p>
 
 **Updated Liquid Glass** — seven glass presets for After Effects:
 

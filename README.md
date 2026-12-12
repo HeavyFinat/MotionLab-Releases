@@ -18,25 +18,17 @@
 
 ---
 
-> **Сейчас доступен MotionLab 2.9.6.**<br>
-> MotionLab 3.0.0 готовится к публичному выпуску. В нём обновлены Glass, FX Library и Shake.
+> **Скоро — глобальное обновление MotionLab 3.0.0**<br>
+> Обновлённые Glass, FX Library и Shake. Сейчас для скачивания доступна версия 2.9.6.
 
 ## Один рабочий процесс — больше возможностей
 
 MotionLab помогает быстрее оформлять видео и создавать анимацию в After Effects. Выберите пресет, настройте его параметры в интерфейсе и примените к композиции.
 
 <p align="center">
-  <img src="https://github.com/HeavyFinat/MotionLab-Releases/releases/download/v2.10.13/home-grid-980.png" alt="Главное окно MotionLab с карточками инструментов" width="840">
+  <img src="assets/motionlab-3.0.0-home-ru.webp" alt="Главное окно MotionLab 3.0.0" width="840">
 </p>
-<p align="center"><sub>Интерфейс текущей публичной версии 2.9.6.</sub></p>
-
-<details>
-<summary>Посмотреть альтернативный вид библиотеки</summary>
-
-<p align="center">
-  <img src="https://github.com/HeavyFinat/MotionLab-Releases/releases/download/v2.10.13/home-row-980.png" alt="Главное окно MotionLab, список инструментов" width="840">
-</p>
-</details>
+<p align="center"><sub>Главное окно MotionLab 3.0.0</sub></p>
 
 ## Что внутри
 
@@ -49,7 +41,11 @@ MotionLab помогает быстрее оформлять видео и со�
 | **Objects & My Presets** | Сохранение своих объектов и повторное использование пресетов. |
 | **Медиаинструменты** | Субтитры SRT, определение BPM, поиск пауз и конвертация медиа. |
 
-## Скоро: MotionLab 3.0.0
+## Что нового в MotionLab 3.0.0
+
+<p align="center">
+  <img src="assets/motionlab-3.0.0-glass.webp" alt="Настройки Liquid Glass и семь пресетов в MotionLab 3.0.0" width="840">
+</p>
 
 **Обновлённый Liquid Glass** — семь вариантов стеклянных элементов для After Effects:
 
