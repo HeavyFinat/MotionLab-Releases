@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/hero.png" alt="MotionLab — инструменты для моушн-дизайна" width="100%">
+  <a href="https://get.motionlab-app.workers.dev/"><img src="assets/hero.png" alt="MotionLab — инструменты для моушн-дизайна" width="100%"></a>
 </p>
 
 <p align="center">
@@ -13,7 +13,7 @@
 </p>
 
 <p align="center">
-  Windows x64 · Русский / English · <a href="README.en.md">English</a> · <a href="https://github.com/HeavyFinat/MotionLab-Releases/releases">Все обновления</a>
+  <a href="https://get.motionlab-app.workers.dev/"><strong>Официальный сайт MotionLab</strong></a> · Windows x64 · Русский / English · <a href="README.en.md">English</a> · <a href="https://github.com/HeavyFinat/MotionLab-Releases/releases">Все обновления</a>
 </p>
 
 ---
