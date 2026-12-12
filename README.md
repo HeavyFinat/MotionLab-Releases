@@ -63,10 +63,10 @@ MotionLab помогает быстрее оформлять видео и со�
 
 ## Лицензии
 
-| 30 дней | 1 год | Навсегда |
-| :---: | :---: | :---: |
-| Доступ на месяц | Доступ на год | Без ограничения срока |
-| [Узнать цену](https://t.me/MotionLabPrograManager) | [Узнать цену](https://t.me/MotionLabPrograManager) | [Узнать цену](https://t.me/MotionLabPrograManager) |
+| 1 месяц | Полгода | 1 год | Навсегда |
+| :---: | :---: | :---: | :---: |
+| 30 дней | 6 месяцев | 1 год | Без ограничения срока |
+| [Узнать цену](https://t.me/MotionLabPrograManager) | [Узнать цену](https://t.me/MotionLabPrograManager) | [Узнать цену](https://t.me/MotionLabPrograManager) | [Узнать цену](https://t.me/MotionLabPrograManager) |
 
 Актуальные цены и условия покупки уточняйте у менеджера в Telegram.
 

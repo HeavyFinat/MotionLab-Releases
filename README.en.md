@@ -63,10 +63,10 @@ The update will be available in [Releases](https://github.com/HeavyFinat/MotionL
 
 ## Licenses
 
-| 30 days | 1 year | Lifetime |
-| :---: | :---: | :---: |
-| Monthly access | Yearly access | No expiration |
-| [Ask for pricing](https://t.me/MotionLabPrograManager) | [Ask for pricing](https://t.me/MotionLabPrograManager) | [Ask for pricing](https://t.me/MotionLabPrograManager) |
+| 1 month | 6 months | 1 year | Lifetime |
+| :---: | :---: | :---: | :---: |
+| 30 days | 6 months | 1 year | No expiration |
+| [Ask for pricing](https://t.me/MotionLabPrograManager) | [Ask for pricing](https://t.me/MotionLabPrograManager) | [Ask for pricing](https://t.me/MotionLabPrograManager) | [Ask for pricing](https://t.me/MotionLabPrograManager) |
 
 Contact the MotionLab manager on Telegram for current prices and purchase terms.
 
