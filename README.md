@@ -21,6 +21,11 @@
 > **Скоро — глобальное обновление MotionLab 3.0.0**<br>
 > Обновлённые Glass, FX Library и Shake. Сейчас для скачивания доступна версия 2.9.6.
 
+<p align="center">
+  <a href="assets/motionlab-3.0.0-winter.mp4"><img src="assets/motionlab-3.0.0-winter.webp" alt="Зимняя тема MotionLab 3.0.0 — снег на главном экране" width="840"></a>
+</p>
+<p align="center"><sub>Зимняя тема MotionLab 3.0.0 · <a href="assets/motionlab-3.0.0-winter.mp4">Открыть MP4</a></sub></p>
+
 ## Один рабочий процесс — больше возможностей
 
 MotionLab помогает быстрее оформлять видео и создавать анимацию в After Effects. Выберите пресет, настройте его параметры в интерфейсе и примените к композиции.

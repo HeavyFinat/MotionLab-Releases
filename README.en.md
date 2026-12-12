@@ -21,6 +21,11 @@
 > **Coming soon — MotionLab 3.0.0, a major update**<br>
 > Updated Glass, FX Library and Shake. Version 2.9.6 is currently available to download.
 
+<p align="center">
+  <a href="assets/motionlab-3.0.0-winter.mp4"><img src="assets/motionlab-3.0.0-winter.webp" alt="MotionLab 3.0.0 winter theme — snow on the home screen" width="840"></a>
+</p>
+<p align="center"><sub>MotionLab 3.0.0 winter theme · <a href="assets/motionlab-3.0.0-winter.mp4">Open MP4</a></sub></p>
+
 ## A toolkit for your workflow
 
 Choose an After Effects preset, adjust its parameters in MotionLab, and apply it to your composition.
