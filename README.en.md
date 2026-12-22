@@ -18,8 +18,8 @@
 
 ---
 
-> **Coming soon — MotionLab 3.0.0, a major update**<br>
-> Updated Glass, FX Library and Shake. Version 2.9.6 is currently available to download.
+> **MotionLab 3.0.0, a major update, is out now**<br>
+> Updated Glass, FX Library and Shake. [Download Setup.exe](https://github.com/HeavyFinat/MotionLab-Releases/releases/latest/download/Setup.exe)
 
 <p align="center">
   <a href="assets/motionlab-3.0.0-winter.mp4"><img src="assets/motionlab-3.0.0-winter.webp" alt="MotionLab 3.0.0 winter theme — snow on the home screen" width="840"></a>
@@ -59,14 +59,14 @@ Choose an After Effects preset, adjust its parameters in MotionLab, and apply it
 
 Adjust size, corner radius, refraction, frost, edge brightness, highlights and shadows. The updated engine uses native After Effects tools.
 
-The update will be available in [Releases](https://github.com/HeavyFinat/MotionLab-Releases/releases) once published.
+The update is available in [Releases](https://github.com/HeavyFinat/MotionLab-Releases/releases/latest).
 
 ## Licenses
 
 | 1 month | 6 months | 1 year | Lifetime |
 | :---: | :---: | :---: | :---: |
 | 30 days | 6 months | 1 year | No expiration |
-| **&#36;9.99** | **&#36;24.99** | **&#36;44.99** | **&#36;99.99** |
+| **&#36;4.99** | **&#36;14.99** | **&#36;24.99** | **&#36;49.99** |
 | [Buy](https://t.me/MotionLabPrograManager) | [Buy](https://t.me/MotionLabPrograManager) | [Buy](https://t.me/MotionLabPrograManager) | [Buy](https://t.me/MotionLabPrograManager) |
 
 Prices are for the full license term.

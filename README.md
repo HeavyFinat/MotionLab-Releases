@@ -18,8 +18,8 @@
 
 ---
 
-> **Скоро — глобальное обновление MotionLab 3.0.0**<br>
-> Обновлённые Glass, FX Library и Shake. Сейчас для скачивания доступна версия 2.9.6.
+> **Вышло глобальное обновление MotionLab 3.0.0**<br>
+> Обновлённые Glass, FX Library и Shake. [Скачать Setup.exe](https://github.com/HeavyFinat/MotionLab-Releases/releases/latest/download/Setup.exe)
 
 <p align="center">
   <a href="assets/motionlab-3.0.0-winter.mp4"><img src="assets/motionlab-3.0.0-winter.webp" alt="Зимняя тема MotionLab 3.0.0 — снег на главном экране" width="840"></a>
@@ -59,14 +59,14 @@ MotionLab помогает быстрее оформлять видео и со�
 
 В новой версии можно настраивать размеры, скругление, преломление, матовость, яркость кромки, блики и тени. Стекло создаётся нативными средствами After Effects.
 
-Обновление будет доступно в разделе [Releases](https://github.com/HeavyFinat/MotionLab-Releases/releases) после публикации.
+Обновление доступно в разделе [Releases](https://github.com/HeavyFinat/MotionLab-Releases/releases/latest).
 
 ## Лицензии
 
 | 1 месяц | Полгода | 1 год | Навсегда |
 | :---: | :---: | :---: | :---: |
 | 30 дней | 6 месяцев | 1 год | Без ограничения срока |
-| **&#36;9.99** | **&#36;24.99** | **&#36;44.99** | **&#36;99.99** |
+| **&#36;4.99** | **&#36;14.99** | **&#36;24.99** | **&#36;49.99** |
 | [Купить](https://t.me/MotionLabPrograManager) | [Купить](https://t.me/MotionLabPrograManager) | [Купить](https://t.me/MotionLabPrograManager) | [Купить](https://t.me/MotionLabPrograManager) |
 
 Цены указаны за весь срок лицензии.
