@@ -22,7 +22,7 @@
 > A marker on every beat, a new Silence tool and a new icon. [Download Setup.exe](https://github.com/HeavyFinat/MotionLab-Releases/releases/latest/download/Setup.exe)
 
 <p align="center">
-  <a href="assets/app-tour-en.mp4"><img src="assets/app-tour-en.webp" alt="MotionLab 3.0.0: text, glass, easing, BPM and silence" width="840"></a>
+  <a href="assets/app-tour-en.mp4"><img src="assets/app-tour-live-en.webp" alt="MotionLab 3.0.0: text, glass, easing, BPM and silence" width="840"></a>
 </p>
 <p align="center"><sub>The app in action · <a href="assets/app-tour-en.mp4">Open MP4</a></sub></p>
 
@@ -31,7 +31,7 @@
 Choose an After Effects preset, adjust its parameters in MotionLab, and apply it to your composition.
 
 <p align="center">
-  <a href="assets/app-home-live-en.mp4"><img src="assets/app-home-live-en.webp" alt="MotionLab 3.0.0 home screen" width="840"></a>
+  <a href="assets/app-home-live-en.mp4"><img src="assets/app-home-tour-en.webp" alt="MotionLab 3.0.0 home screen" width="840"></a>
 </p>
 <p align="center"><sub>MotionLab 3.0.0 home screen · <a href="assets/app-home-live-en.mp4">Open MP4</a></sub></p>
 

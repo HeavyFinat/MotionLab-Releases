@@ -22,7 +22,7 @@
 > Метки на каждом ударе, новая «Тишина» и новая иконка. [Скачать Setup.exe](https://github.com/HeavyFinat/MotionLab-Releases/releases/latest/download/Setup.exe)
 
 <p align="center">
-  <a href="assets/app-tour-ru.mp4"><img src="assets/app-tour-ru.webp" alt="MotionLab 3.0.0: текст, стекло, кривые, BPM и тишина" width="840"></a>
+  <a href="assets/app-tour-ru.mp4"><img src="assets/app-tour-live-ru.webp" alt="MotionLab 3.0.0: текст, стекло, кривые, BPM и тишина" width="840"></a>
 </p>
 <p align="center"><sub>Программа в работе · <a href="assets/app-tour-ru.mp4">Открыть MP4</a></sub></p>
 
@@ -31,7 +31,7 @@
 MotionLab помогает быстрее оформлять видео и создавать анимацию в After Effects. Выберите пресет, настройте его параметры в интерфейсе и примените к композиции.
 
 <p align="center">
-  <a href="assets/app-home-live-ru.mp4"><img src="assets/app-home-live-ru.webp" alt="Главное окно MotionLab 3.0.0" width="840"></a>
+  <a href="assets/app-home-live-ru.mp4"><img src="assets/app-home-tour-ru.webp" alt="Главное окно MotionLab 3.0.0" width="840"></a>
 </p>
 <p align="center"><sub>Главное окно MotionLab 3.0.0 · <a href="assets/app-home-live-ru.mp4">Открыть MP4</a></sub></p>
 
