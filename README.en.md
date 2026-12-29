@@ -22,18 +22,18 @@
 > A marker on every beat, a new Silence tool and a new icon. [Download Setup.exe](https://github.com/HeavyFinat/MotionLab-Releases/releases/latest/download/Setup.exe)
 
 <p align="center">
-  <a href="assets/app-tour-en.mp4"><img src="assets/app-tour-live-en.webp" alt="MotionLab 3.0.0: text, glass, easing, BPM and silence" width="840"></a>
+  <a href="assets/tour-snow-en.mp4"><img src="assets/tour-snow-en.webp" alt="MotionLab 3.0.0: text, glass, easing, BPM and silence" width="840"></a>
 </p>
-<p align="center"><sub>The app in action · <a href="assets/app-tour-en.mp4">Open MP4</a></sub></p>
+<p align="center"><sub>The app in action · <a href="assets/tour-snow-en.mp4">Open MP4</a></sub></p>
 
 ## A toolkit for your workflow
 
 Choose an After Effects preset, adjust its parameters in MotionLab, and apply it to your composition.
 
 <p align="center">
-  <a href="assets/app-home-live-en.mp4"><img src="assets/app-home-tour-en.webp" alt="MotionLab 3.0.0 home screen" width="840"></a>
+  <a href="assets/home-snow-en.mp4"><img src="assets/home-snow-en.webp" alt="MotionLab 3.0.0 home screen" width="840"></a>
 </p>
-<p align="center"><sub>MotionLab 3.0.0 home screen · <a href="assets/app-home-live-en.mp4">Open MP4</a></sub></p>
+<p align="center"><sub>MotionLab 3.0.0 home screen · <a href="assets/home-snow-en.mp4">Open MP4</a></sub></p>
 
 ## What's inside
 
@@ -51,7 +51,7 @@ Choose an After Effects preset, adjust its parameters in MotionLab, and apply it
 ### Beat markers
 
 <p align="center">
-  <img src="assets/app-bpm-en.webp" alt="MotionLab BPM detector with a marker on every beat" width="840">
+  <img src="assets/bpm-snow-en.webp" alt="MotionLab BPM detector with a marker on every beat" width="840">
 </p>
 
 The BPM detector shows a large waveform with a marker on every beat. You can send the markers to your After Effects composition. If the file is speech or noise without a rhythm, the app says so and adds nothing extra.
@@ -59,7 +59,7 @@ The BPM detector shows a large waveform with a marker on every beat. You can sen
 ### Silence removal
 
 <p align="center">
-  <img src="assets/app-silence-en.webp" alt="Silence removal: the pauses that will be cut are highlighted" width="840">
+  <img src="assets/silence-snow-en.webp" alt="Silence removal: the pauses that will be cut are highlighted" width="840">
 </p>
 
 The app highlights the pauses it will cut and shows how many seconds you save. The highlight changes together with the settings.
@@ -67,7 +67,7 @@ The app highlights the pauses it will cut and shows how many seconds you save. T
 ### Liquid Glass
 
 <p align="center">
-  <img src="assets/app-glass-en.webp" alt="Liquid Glass controls and seven presets in MotionLab 3.0.0" width="840">
+  <img src="assets/glass-snow-en.webp" alt="Liquid Glass controls and seven presets in MotionLab 3.0.0" width="840">
 </p>
 
 Seven glass presets for After Effects:

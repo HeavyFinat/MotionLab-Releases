@@ -22,18 +22,18 @@
 > Метки на каждом ударе, новая «Тишина» и новая иконка. [Скачать Setup.exe](https://github.com/HeavyFinat/MotionLab-Releases/releases/latest/download/Setup.exe)
 
 <p align="center">
-  <a href="assets/app-tour-ru.mp4"><img src="assets/app-tour-live-ru.webp" alt="MotionLab 3.0.0: текст, стекло, кривые, BPM и тишина" width="840"></a>
+  <a href="assets/tour-snow-ru.mp4"><img src="assets/tour-snow-ru.webp" alt="MotionLab 3.0.0: текст, стекло, кривые, BPM и тишина" width="840"></a>
 </p>
-<p align="center"><sub>Программа в работе · <a href="assets/app-tour-ru.mp4">Открыть MP4</a></sub></p>
+<p align="center"><sub>Программа в работе · <a href="assets/tour-snow-ru.mp4">Открыть MP4</a></sub></p>
 
 ## Один рабочий процесс — больше возможностей
 
 MotionLab помогает быстрее оформлять видео и создавать анимацию в After Effects. Выберите пресет, настройте его параметры в интерфейсе и примените к композиции.
 
 <p align="center">
-  <a href="assets/app-home-live-ru.mp4"><img src="assets/app-home-tour-ru.webp" alt="Главное окно MotionLab 3.0.0" width="840"></a>
+  <a href="assets/home-snow-ru.mp4"><img src="assets/home-snow-ru.webp" alt="Главное окно MotionLab 3.0.0" width="840"></a>
 </p>
-<p align="center"><sub>Главное окно MotionLab 3.0.0 · <a href="assets/app-home-live-ru.mp4">Открыть MP4</a></sub></p>
+<p align="center"><sub>Главное окно MotionLab 3.0.0 · <a href="assets/home-snow-ru.mp4">Открыть MP4</a></sub></p>
 
 ## Что внутри
 
@@ -51,7 +51,7 @@ MotionLab помогает быстрее оформлять видео и со�
 ### Метки ударов
 
 <p align="center">
-  <img src="assets/app-bpm-ru.webp" alt="BPM-детектор MotionLab с меткой на каждом ударе" width="840">
+  <img src="assets/bpm-snow-ru.webp" alt="BPM-детектор MotionLab с меткой на каждом ударе" width="840">
 </p>
 
 BPM-детектор показывает крупную волну звука с меткой на каждом ударе. Метки можно отправить в композицию After Effects. Если в файле речь или шум без ритма, программа скажет об этом и не поставит лишнего.
@@ -59,7 +59,7 @@ BPM-детектор показывает крупную волну звука �
 ### Тишина
 
 <p align="center">
-  <img src="assets/app-silence-ru.webp" alt="Инструмент «Тишина»: подсвечены паузы, которые будут вырезаны" width="840">
+  <img src="assets/silence-snow-ru.webp" alt="Инструмент «Тишина»: подсвечены паузы, которые будут вырезаны" width="840">
 </p>
 
 Программа заранее подсвечивает паузы, которые вырежет, и показывает, сколько секунд вы сэкономите. Подсветка меняется вместе с настройками.
@@ -67,7 +67,7 @@ BPM-детектор показывает крупную волну звука �
 ### Liquid Glass
 
 <p align="center">
-  <img src="assets/app-glass-ru.webp" alt="Настройки Liquid Glass и семь пресетов в MotionLab 3.0.0" width="840">
+  <img src="assets/glass-snow-ru.webp" alt="Настройки Liquid Glass и семь пресетов в MotionLab 3.0.0" width="840">
 </p>
 
 Семь вариантов стеклянных элементов для After Effects:
