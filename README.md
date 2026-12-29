@@ -31,9 +31,9 @@
 MotionLab помогает быстрее оформлять видео и создавать анимацию в After Effects. Выберите пресет, настройте его параметры в интерфейсе и примените к композиции.
 
 <p align="center">
-  <img src="assets/app-home-ru.webp" alt="Главное окно MotionLab 3.0.0" width="840">
+  <a href="assets/app-home-live-ru.mp4"><img src="assets/app-home-live-ru.webp" alt="Главное окно MotionLab 3.0.0" width="840"></a>
 </p>
-<p align="center"><sub>Главное окно MotionLab 3.0.0</sub></p>
+<p align="center"><sub>Главное окно MotionLab 3.0.0 · <a href="assets/app-home-live-ru.mp4">Открыть MP4</a></sub></p>
 
 ## Что внутри
 

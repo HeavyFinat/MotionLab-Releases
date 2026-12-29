@@ -31,9 +31,9 @@
 Choose an After Effects preset, adjust its parameters in MotionLab, and apply it to your composition.
 
 <p align="center">
-  <img src="assets/app-home-en.webp" alt="MotionLab 3.0.0 home screen" width="840">
+  <a href="assets/app-home-live-en.mp4"><img src="assets/app-home-live-en.webp" alt="MotionLab 3.0.0 home screen" width="840"></a>
 </p>
-<p align="center"><sub>MotionLab 3.0.0 home screen</sub></p>
+<p align="center"><sub>MotionLab 3.0.0 home screen · <a href="assets/app-home-live-en.mp4">Open MP4</a></sub></p>
 
 ## What's inside
 
