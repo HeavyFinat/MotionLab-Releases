@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://get.motionlab-app.workers.dev/"><img src="assets/hero.png" alt="MotionLab — инструменты для моушн-дизайна" width="100%"></a>
+  <a href="https://get.motionlab-app.workers.dev/"><img src="assets/header-ru.webp" alt="MotionLab: пресеты и инструменты для After Effects" width="100%"></a>
 </p>
 
 <p align="center">
@@ -8,8 +8,8 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/HeavyFinat/MotionLab-Releases/releases/latest/download/Setup.exe"><img src="assets/download-ru.png" alt="Скачать MotionLab для Windows" width="260"></a>
-  <a href="https://t.me/MotionLabPrograManager"><img src="assets/buy-ru.png" alt="Купить лицензию MotionLab в Telegram" width="260"></a>
+  <a href="https://github.com/HeavyFinat/MotionLab-Releases/releases/latest/download/Setup.exe"><img src="assets/button-download-ru.png" alt="Скачать MotionLab для Windows" width="260"></a>
+  <a href="https://t.me/MotionLabPrograManager"><img src="assets/button-buy-ru.png" alt="Купить лицензию MotionLab в Telegram" width="260"></a>
 </p>
 
 <p align="center">
@@ -18,20 +18,20 @@
 
 ---
 
-> **Вышло глобальное обновление MotionLab 3.0.0**<br>
-> Обновлённые Glass, FX Library и Shake. [Скачать Setup.exe](https://github.com/HeavyFinat/MotionLab-Releases/releases/latest/download/Setup.exe)
+> **Свежее обновление MotionLab 3.0.0**<br>
+> Метки на каждом ударе, новая «Тишина» и новая иконка. [Скачать Setup.exe](https://github.com/HeavyFinat/MotionLab-Releases/releases/latest/download/Setup.exe)
 
 <p align="center">
-  <a href="assets/motionlab-3.0.0-winter.mp4"><img src="assets/motionlab-3.0.0-winter.webp" alt="Зимняя тема MotionLab 3.0.0 — снег на главном экране" width="840"></a>
+  <a href="assets/app-tour-ru.mp4"><img src="assets/app-tour-ru.webp" alt="MotionLab 3.0.0: текст, стекло, кривые, BPM и тишина" width="840"></a>
 </p>
-<p align="center"><sub>Зимняя тема MotionLab 3.0.0 · <a href="assets/motionlab-3.0.0-winter.mp4">Открыть MP4</a></sub></p>
+<p align="center"><sub>Программа в работе · <a href="assets/app-tour-ru.mp4">Открыть MP4</a></sub></p>
 
 ## Один рабочий процесс — больше возможностей
 
 MotionLab помогает быстрее оформлять видео и создавать анимацию в After Effects. Выберите пресет, настройте его параметры в интерфейсе и примените к композиции.
 
 <p align="center">
-  <img src="assets/motionlab-3.0.0-home-ru.webp" alt="Главное окно MotionLab 3.0.0" width="840">
+  <img src="assets/app-home-ru.webp" alt="Главное окно MotionLab 3.0.0" width="840">
 </p>
 <p align="center"><sub>Главное окно MotionLab 3.0.0</sub></p>
 
@@ -48,16 +48,34 @@ MotionLab помогает быстрее оформлять видео и со�
 
 ## Что нового в MotionLab 3.0.0
 
+### Метки ударов
+
 <p align="center">
-  <img src="assets/motionlab-3.0.0-glass.webp" alt="Настройки Liquid Glass и семь пресетов в MotionLab 3.0.0" width="840">
+  <img src="assets/app-bpm-ru.webp" alt="BPM-детектор MotionLab с меткой на каждом ударе" width="840">
 </p>
 
-**Обновлённый Liquid Glass** — семь вариантов стеклянных элементов для After Effects:
+BPM-детектор показывает крупную волну звука с меткой на каждом ударе. Метки можно отправить в композицию After Effects. Если в файле речь или шум без ритма, программа скажет об этом и не поставит лишнего.
+
+### Тишина
+
+<p align="center">
+  <img src="assets/app-silence-ru.webp" alt="Инструмент «Тишина»: подсвечены паузы, которые будут вырезаны" width="840">
+</p>
+
+Программа заранее подсвечивает паузы, которые вырежет, и показывает, сколько секунд вы сэкономите. Подсветка меняется вместе с настройками.
+
+### Liquid Glass
+
+<p align="center">
+  <img src="assets/app-glass-ru.webp" alt="Настройки Liquid Glass и семь пресетов в MotionLab 3.0.0" width="840">
+</p>
+
+Семь вариантов стеклянных элементов для After Effects:
 
 - **Liquid Glass, Optical Prism, Frosted Modern** — преломление, цветная кромка и матовость.
 - **Notification, Glass Button, Title Plate, Glass Badge** — стеклянные элементы для интерфейсов, карточек и заголовков.
 
-В новой версии можно настраивать размеры, скругление, преломление, матовость, яркость кромки, блики и тени. Стекло создаётся нативными средствами After Effects.
+Можно настраивать размеры, скругление, преломление, матовость, яркость кромки, блики и тени. Стекло создаётся нативными средствами After Effects.
 
 Обновление доступно в разделе [Releases](https://github.com/HeavyFinat/MotionLab-Releases/releases/latest).
 

@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://get.motionlab-app.workers.dev/"><img src="assets/hero.png" alt="MotionLab — motion design toolkit" width="100%"></a>
+  <a href="https://get.motionlab-app.workers.dev/"><img src="assets/header-en.webp" alt="MotionLab: presets and tools for After Effects" width="100%"></a>
 </p>
 
 <p align="center">
@@ -8,8 +8,8 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/HeavyFinat/MotionLab-Releases/releases/latest/download/Setup.exe"><img src="assets/download-en.png" alt="Download MotionLab for Windows" width="260"></a>
-  <a href="https://t.me/MotionLabPrograManager"><img src="assets/buy-en.png" alt="Buy a MotionLab license on Telegram" width="260"></a>
+  <a href="https://github.com/HeavyFinat/MotionLab-Releases/releases/latest/download/Setup.exe"><img src="assets/button-download-en.png" alt="Download MotionLab for Windows" width="260"></a>
+  <a href="https://t.me/MotionLabPrograManager"><img src="assets/button-buy-en.png" alt="Buy a MotionLab license on Telegram" width="260"></a>
 </p>
 
 <p align="center">
@@ -18,20 +18,20 @@
 
 ---
 
-> **MotionLab 3.0.0, a major update, is out now**<br>
-> Updated Glass, FX Library and Shake. [Download Setup.exe](https://github.com/HeavyFinat/MotionLab-Releases/releases/latest/download/Setup.exe)
+> **Fresh update for MotionLab 3.0.0**<br>
+> A marker on every beat, a new Silence tool and a new icon. [Download Setup.exe](https://github.com/HeavyFinat/MotionLab-Releases/releases/latest/download/Setup.exe)
 
 <p align="center">
-  <a href="assets/motionlab-3.0.0-winter.mp4"><img src="assets/motionlab-3.0.0-winter.webp" alt="MotionLab 3.0.0 winter theme — snow on the home screen" width="840"></a>
+  <a href="assets/app-tour-en.mp4"><img src="assets/app-tour-en.webp" alt="MotionLab 3.0.0: text, glass, easing, BPM and silence" width="840"></a>
 </p>
-<p align="center"><sub>MotionLab 3.0.0 winter theme · <a href="assets/motionlab-3.0.0-winter.mp4">Open MP4</a></sub></p>
+<p align="center"><sub>The app in action · <a href="assets/app-tour-en.mp4">Open MP4</a></sub></p>
 
 ## A toolkit for your workflow
 
 Choose an After Effects preset, adjust its parameters in MotionLab, and apply it to your composition.
 
 <p align="center">
-  <img src="assets/motionlab-3.0.0-home-en.webp" alt="MotionLab 3.0.0 home screen" width="840">
+  <img src="assets/app-home-en.webp" alt="MotionLab 3.0.0 home screen" width="840">
 </p>
 <p align="center"><sub>MotionLab 3.0.0 home screen</sub></p>
 
@@ -48,11 +48,29 @@ Choose an After Effects preset, adjust its parameters in MotionLab, and apply it
 
 ## What's new in MotionLab 3.0.0
 
+### Beat markers
+
 <p align="center">
-  <img src="assets/motionlab-3.0.0-glass.webp" alt="Liquid Glass controls and seven presets in MotionLab 3.0.0" width="840">
+  <img src="assets/app-bpm-en.webp" alt="MotionLab BPM detector with a marker on every beat" width="840">
 </p>
 
-**Updated Liquid Glass** — seven glass presets for After Effects:
+The BPM detector shows a large waveform with a marker on every beat. You can send the markers to your After Effects composition. If the file is speech or noise without a rhythm, the app says so and adds nothing extra.
+
+### Silence removal
+
+<p align="center">
+  <img src="assets/app-silence-en.webp" alt="Silence removal: the pauses that will be cut are highlighted" width="840">
+</p>
+
+The app highlights the pauses it will cut and shows how many seconds you save. The highlight changes together with the settings.
+
+### Liquid Glass
+
+<p align="center">
+  <img src="assets/app-glass-en.webp" alt="Liquid Glass controls and seven presets in MotionLab 3.0.0" width="840">
+</p>
+
+Seven glass presets for After Effects:
 
 - Liquid Glass, Optical Prism and Frosted Modern
 - Notification, Glass Button, Title Plate and Glass Badge
