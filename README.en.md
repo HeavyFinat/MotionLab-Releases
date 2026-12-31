@@ -18,8 +18,8 @@
 
 ---
 
-> **Fresh update for MotionLab 3.0.0**<br>
-> A marker on every beat, a new Silence tool and a new icon. [Download Setup.exe](https://github.com/HeavyFinat/MotionLab-Releases/releases/latest/download/Setup.exe)
+> **Fresh update: MotionLab 3.1.0**<br>
+> Clean speech, Repeats, Frame format and 14 new text styles. [Download Setup.exe](https://github.com/HeavyFinat/MotionLab-Releases/releases/latest/download/Setup.exe)
 
 <p align="center">
   <a href="assets/tour-snow-en.mp4"><img src="assets/tour-snow-en.webp" alt="MotionLab 3.0.0: text, glass, easing, BPM and silence" width="840"></a>
@@ -44,9 +44,18 @@ Choose an After Effects preset, adjust its parameters in MotionLab, and apply it
 | **Glass** | Custom glass shapes, frost, refraction and highlights. |
 | **Easing & Expressions** | Motion curves and reusable expressions. |
 | **Objects & My Presets** | Save and reuse your own objects and presets. |
-| **Media tools** | SRT subtitles, BPM detection, silence detection and media conversion. |
+| **Media tools** | SRT subtitles, BPM, silence detection, Clean speech, Repeats, Frame format and media conversion. |
 
-## What's new in MotionLab 3.0.0
+## What's new in MotionLab 3.1.0
+
+- **Clean speech**: finds swear words, you tick the ones you want, and the app mutes them or covers them with a beep.
+- **Repeats**: finds repeated phrases and failed takes in speech and cuts the ones you choose.
+- **Frame format**: turns a video into vertical, square and other formats.
+- **14 new AddText styles**, including 3D ones.
+- Captions, BPM and Silence are more accurate.
+- Fixed effects, text animations, Objects and Scripts.
+
+## Tools in action
 
 ### Beat markers
 
