@@ -18,8 +18,8 @@
 
 ---
 
-> **Fresh update: MotionLab 3.1.0**<br>
-> Clean speech, Repeats, Frame format and 14 new text styles. [Download Setup.exe](https://github.com/HeavyFinat/MotionLab-Releases/releases/latest/download/Setup.exe)
+> **MotionLab 3.2.0: try it free for 1 day**<br>
+> The whole app is open for 1 day without a key and without limits. [Download Setup.exe](https://github.com/HeavyFinat/MotionLab-Releases/releases/latest/download/Setup.exe)
 
 <p align="center">
   <a href="assets/tour-snow-en.mp4"><img src="assets/tour-snow-en.webp" alt="MotionLab 3.0.0: text, glass, easing, BPM and silence" width="840"></a>
@@ -46,7 +46,13 @@ Choose an After Effects preset, adjust its parameters in MotionLab, and apply it
 | **Objects & My Presets** | Save and reuse your own objects and presets. |
 | **Media tools** | SRT subtitles, BPM, silence detection, Clean speech, Repeats, Frame format and media conversion. |
 
-## What's new in MotionLab 3.1.0
+## What's new in MotionLab 3.2.0
+
+- **1 day free**: the whole app is open without a key from the first use. Starting that day needs an internet connection.
+- After Effects opens by itself once the effect is on the layer, not the moment you press the button.
+- The **Chrome** style in AddText is rebuilt: brighter and lighter.
+
+## Added in MotionLab 3.1.0
 
 - **Clean speech**: finds swear words, you tick the ones you want, and the app mutes them or covers them with a beep.
 - **Repeats**: finds repeated phrases and failed takes in speech and cuts the ones you choose.
@@ -88,7 +94,7 @@ Adjust size, corner radius, refraction, frost, edge brightness, highlights and s
 
 The update is available in [Releases](https://github.com/HeavyFinat/MotionLab-Releases/releases/latest).
 
-## Licenses
+## Pro licenses
 
 | 1 month | 6 months | 1 year | Lifetime |
 | :---: | :---: | :---: | :---: |
@@ -102,8 +108,8 @@ Prices are for the full license term.
 
 1. Download `Setup.exe` from the [latest release](https://github.com/HeavyFinat/MotionLab-Releases/releases/latest).
 2. Run the installer. The packaged application does not require Node.js.
-3. Purchase a license from the [MotionLab manager](https://t.me/MotionLabPrograManager).
-4. Paste your license key into the activation screen.
+3. Use the whole app free for 1 day, without a key.
+4. To continue, buy a license [on the website](https://get.motionlab-app.workers.dev/buy) or from the [MotionLab manager](https://t.me/MotionLabPrograManager). In the app, click the status text at the top right and paste the key. After the free day this window opens by itself.
 
 An installed copy of Adobe After Effects is required for AE presets. Some presets require third-party plugins or fonts. Media components are downloaded on demand, and their initial download requires an internet connection.
 
