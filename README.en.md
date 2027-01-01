@@ -18,7 +18,7 @@
 
 ---
 
-> **MotionLab 3.2.0: try it free for 1 day**<br>
+> **MotionLab 3.2.1: try it free for 1 day**<br>
 > The whole app is open for 1 day without a key and without limits. [Download Setup.exe](https://github.com/HeavyFinat/MotionLab-Releases/releases/latest/download/Setup.exe)
 
 <p align="center">
@@ -46,7 +46,14 @@ Choose an After Effects preset, adjust its parameters in MotionLab, and apply it
 | **Objects & My Presets** | Save and reuse your own objects and presets. |
 | **Media tools** | SRT subtitles, BPM, silence detection, Clean speech, Repeats, Frame format and media conversion. |
 
-## What's new in MotionLab 3.2.0
+## What's new in MotionLab 3.2.1
+
+- **Effects match the preview**: Transitions, Text and Styles adapt to the size of the layer or text.
+- **Bright Bloom** and **Hard Contrast** open in After Effects 2023.
+- The **BPM detector** sets no markers where shouting or speech interrupts the music.
+- If a preset needs a missing plugin, the app names it.
+
+## Added in MotionLab 3.2.0
 
 - **1 day free**: the whole app is open without a key from the first use. Starting that day needs an internet connection.
 - After Effects opens by itself once the effect is on the layer, not the moment you press the button.
