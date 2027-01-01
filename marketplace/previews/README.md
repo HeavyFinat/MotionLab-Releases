@@ -1,1 +1,1 @@
-Проверенные PNG-превью публикаций.
+Validated PNG previews for Market packages.

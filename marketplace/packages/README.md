@@ -1,1 +1,1 @@
-Проверенные файлы. Каталог обновляется автоматически после одобрения PR.
+Validated files. The catalog updates automatically after a PR is approved.
