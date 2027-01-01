@@ -46,7 +46,10 @@ export async function verifyPr(service,number,{bytes=null,requireMerged=false,ex
   if(path.posix.basename(file.filename,'.json')!==checked.meta.requestId)fail((MLI18N.t("msg_d2f088560b")));
   return {pr,checked,identity:{login:githubLogin(pr.user.login),pr:number,createdAt:pr.created_at,popularity:0}};
 }
+// The owner fills the market and approves every work, so the limits per author are for everybody else.
+const ownerOf=repository=>repository?githubLogin(repository.split('/')[0]):null;
 export async function dailyQuota(service,pr){
+  if(githubLogin(pr.user.login)===ownerOf(service.repository))return;
   const login=githubLogin(pr.user.login),day=pr.created_at.slice(0,10);let count=0,done=false;
   for(let page=1;page<=10&&!done;page++){
     const list=await service.api(`/repos/${service.repository}/pulls?state=all&sort=created&direction=desc&per_page=100&page=${page}`);
@@ -57,11 +60,11 @@ export async function dailyQuota(service,pr){
   if(!done)fail((MLI18N.t("msg_b565478ee1")));
   if(count>3)fail((MLI18N.t("msg_70fef9cca0")));
 }
-export function checkCatalogueQuota(records,mod){
+export function checkCatalogueQuota(records,mod,owner=null){
   const authors=new Map(),days=new Map();let total=0;
   for(const r of records){
+    total+=r.package_bytes+r.preview_bytes;if(r.github_login===owner)continue;
     const key=r.github_login+':'+r.created_at.slice(0,10);days.set(key,(days.get(key)||0)+1);if(days.get(key)>3)fail((MLI18N.t("msg_9d53929a33")));
-    total+=r.package_bytes+r.preview_bytes;
     if(!mod.deleted.includes(r.id)){authors.set(r.github_login,(authors.get(r.github_login)||0)+1);if(authors.get(r.github_login)>10)fail((MLI18N.t("msg_3e7a7a7965")));}
   }
   if(records.length>200||total>GITHUB_LIMITS.totalBytes)fail((MLI18N.t("msg_c02a4d0daf")));
@@ -88,7 +91,7 @@ export async function validatePullRequest(service,number,root='.'){
   if(mod.banned_authors.includes(identity.login))fail((MLI18N.t("msg_088aa80cd4")));
   const records=await quotaRecords(root);
   if(records.some(x=>x.id===checked.meta.requestId))fail((MLI18N.t("msg_550c366923")));
-  checkCatalogueQuota([...records,publicationRecord(checked,identity)],mod);
+  checkCatalogueQuota([...records,publicationRecord(checked,identity)],mod,ownerOf(service.repository));
   return {id:checked.meta.requestId,login:identity.login};
 }
 export async function compileCatalog(service,root='.',{proofForFile}={}){
@@ -111,9 +114,9 @@ export async function compileCatalog(service,root='.',{proofForFile}={}){
     if(!proof?.checked||proof.checked.meta.requestId!==path.basename(name,'.json'))fail((MLI18N.t("msg_79d18e5b80")));
     let popularity=0;
     if(!proofForFile){const issue=await service.api(`/repos/${service.repository}/issues/${proof.identity.pr}`);const reactions=issue.reactions||{};popularity=['+1','heart','hooray','rocket'].reduce((n,k)=>n+(Number.isSafeInteger(reactions[k])?reactions[k]:0),0);}
-    const record=publicationRecord(proof.checked,{...proof.identity,popularity});checkCatalogueQuota([...records,record],mod);records.push(record);packages.push({record,checked:proof.checked});
+    const record=publicationRecord(proof.checked,{...proof.identity,popularity});checkCatalogueQuota([...records,record],mod,ownerOf(service.repository));records.push(record);packages.push({record,checked:proof.checked});
   }
-  checkCatalogueQuota(records,mod);
+  checkCatalogueQuota(records,mod,ownerOf(service.repository));
   const visible=records.filter(r=>!mod.hidden.includes(r.id)&&!mod.deleted.includes(r.id)&&!mod.banned_authors.includes(r.github_login));
   const catalogue=validateCatalog({schema_version:1,rules_version:RULES_VERSION,updated_at:new Date().toISOString(),items:visible});
   for(const folder of ['packages','previews']){await fs.rm(path.join(base,folder),{recursive:true,force:true});await fs.mkdir(path.join(base,folder),{recursive:true});}
